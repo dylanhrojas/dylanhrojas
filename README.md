@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Dylan Hernandez
 
-Aspiring ML Engineer | Python | FastAPI | Data Science Research Intern at CIMAT.
+Computer Systems Engineering graduate (degree certification in process) | Aspiring ML Engineer | Data Science Research Intern at CIMAT.
 
 Data science background — from exploratory analysis and feature engineering to deployed, containerized ML APIs.
 
