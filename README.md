@@ -9,7 +9,7 @@ Data science background — from exploratory analysis and feature engineering to
 ---
 
 ## 🎯 About Me
-- 📍 **Location**: Veracruz, Mexico (Open to Remote)
+- 📍 **Location**: Mexico (Open to Remote)
 - 🎓 **Education**: Computer Systems Engineering, Universidad de Montemorelos
 - 💼 **Current**: Data Science Research Intern at Centro de Investigación en Matemáticas (CIMAT)
 - 🔍 **Focus**: Data science, feature engineering, data pipelines, API design, ML deployment
